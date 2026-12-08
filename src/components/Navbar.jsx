@@ -104,6 +104,15 @@ function Navbar() {
                     <span className="dropdown-link-label">SVI</span>
                     <span className="dropdown-link-desc">Plataforma de inversión inteligente</span>
                   </a>
+                  <a
+                    href="https://tugpt.es"
+                    className="dropdown-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span className="dropdown-link-label">Tu GPT</span>
+                    <span className="dropdown-link-desc">Agentes de IA hechos a medida</span>
+                  </a>
                 </div>
               </div>
             </li>

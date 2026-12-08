@@ -85,6 +85,18 @@ function Home() {
                 </a>
               </div>
             </div>
+
+            <div className="solution-card-new animate-on-scroll">
+              <img src="/TuGPTBolt.png" alt="Tu GPT" className="solution-image-new" />
+              <div className="solution-overlay-new"></div>
+              <div className="solution-content-new">
+                <h3 className="solution-title-new">Tu GPT</h3>
+                <p className="solution-desc-new">Agentes de IA hechos a medida de tu empresa, conectados a tu ERP, tu correo, WhatsApp y tus documentos.</p>
+                <a href="https://tugpt.es" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                  Saber más
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

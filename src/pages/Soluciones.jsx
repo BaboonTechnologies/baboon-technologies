@@ -200,6 +200,98 @@ function Soluciones() {
         </div>
       </section>
 
+      <section className="section solution-detail" id="tugpt">
+        <div className="container">
+          <div className="solution-wrapper slide-up">
+            <div className="solution-header">
+              <h2>Tu GPT</h2>
+              <p>Agentes de IA hechos a medida de tu empresa</p>
+            </div>
+
+            <div className="solution-body">
+              <div className="solution-description">
+                <h3>Descripción</h3>
+                <p>
+                  Tu GPT no es un programa cerrado. Escuchamos cómo trabaja tu equipo y construimos el agente que necesitáis, conectado a lo vuestro: el ERP, el correo, WhatsApp y vuestros documentos.
+                </p>
+                <p>
+                  Ya hay agentes funcionando en empresas de distintos sectores: pasan al ERP los pedidos que llegan por correo, preparan paneles de indicadores con avisos, contestan a clientes desde Outlook, consultan normativa o atienden a comerciales por WhatsApp. Y si preferís empezar poco a poco, también ofrecemos consultoría de IA con un pack de horas mensual.
+                </p>
+                <p>
+                  <a href="https://tugpt.es" target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                    Conoce Tu GPT
+                  </a>
+                </p>
+              </div>
+
+              <div className="solution-features">
+                <h3>Características Principales</h3>
+                <ul className="features-list">
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Agente hecho a medida de cómo trabaja cada empresa</span>
+                  </li>
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Conectado al ERP, el correo, WhatsApp y los documentos</span>
+                  </li>
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Cada respuesta dice de dónde sale</span>
+                  </li>
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Aprende de las correcciones del equipo</span>
+                  </li>
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Lo importante lo valida una persona</span>
+                  </li>
+                  <li>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A84FF" strokeWidth="2">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Consultoría de IA con pack de horas mensual ampliable</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div className="solution-benefits">
+                <h3>Beneficios</h3>
+                <div className="benefits-list">
+                  <div className="benefit-item">
+                    <h4>Se adapta a vosotros</h4>
+                    <p>El agente sigue vuestra forma de trabajar, no al revés</p>
+                  </div>
+                  <div className="benefit-item">
+                    <h4>Menos trabajo repetitivo</h4>
+                    <p>Pedidos, respuestas y consultas que ya no hay que copiar a mano</p>
+                  </div>
+                  <div className="benefit-item">
+                    <h4>Respuestas en las que confiar</h4>
+                    <p>Siempre sabes de dónde sale cada dato y quién valida lo importante</p>
+                  </div>
+                  <div className="benefit-item">
+                    <h4>Mejora con el uso</h4>
+                    <p>Cada corrección del equipo hace que el agente acierte más la próxima vez</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section-dark cta-section">
         <div className="container">
           <div className="cta-content slide-up">
