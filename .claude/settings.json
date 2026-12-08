@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ai1": {
+      "source": {
+        "source": "github",
+        "repo": "Edvantage26/ai1"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ai1@ai1": true
+  }
+}

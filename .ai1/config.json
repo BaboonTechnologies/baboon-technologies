@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Edvantage26/ai1/main/schema/ai1.schema.json",
+  "features": {},
+  "version": 2,
+  "trunk": "main",
+  "verify": [
+    "npx vite build --outDir /tmp/baboon-verify-dist --emptyOutDir"
+  ]
+}
