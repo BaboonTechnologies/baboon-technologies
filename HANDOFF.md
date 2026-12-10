@@ -22,7 +22,7 @@ Web corporativa de **Baboon Technologies**. SPA en React con seis rutas: Home, Q
 | Iconos | Lucide React |
 | Backend | Supabase (Postgres + RLS) |
 | Analítica | Vercel Analytics |
-| Hosting | Vercel (auto deploy en push a `main`) |
+| Hosting | Vercel (despliegue a mano con `vercel --prod`; ver sección 8) |
 | Node | 18+ recomendado |
 
 ## 3. Repositorios y consolas
@@ -30,7 +30,7 @@ Web corporativa de **Baboon Technologies**. SPA en React con seis rutas: Home, Q
 | Recurso | URL | Notas |
 |---|---|---|
 | GitHub | https://github.com/baboon-technologies/baboon-technologies | Rama única `main`, sin PRs |
-| Vercel | Proyecto `baboon-technologies`, team `info-44738373s-projects` | Auto deploy desde `main` |
+| Vercel | Proyecto `baboon-technologies`, team `info-44738373s-projects` | Despliegue a mano (la integración con Git no despliega desde jul 2026) |
 | Supabase | Proyecto ref `mhsttxbecjqseudipdtl` (`https://mhsttxbecjqseudipdtl.supabase.co`) | Solo tabla `contact_messages` |
 | Dominio | `baboontechnologies.com` gestionado desde Vercel | Apex 307 → `www` |
 
@@ -110,13 +110,17 @@ vite.config.js             # solo plugin de React
 
 ## 8. Deploy
 
-Auto por Vercel al hacer push a `main`. No hay staging separado.
+A mano con el CLI de Vercel desde la raíz del repo (enlazado al proyecto por `.vercel/project.json`). El push a
+`main` **no** despliega: la integración con Git no registra despliegues desde julio de 2026. No hay staging separado.
 
 ```bash
-git add .
-git commit -m "..."
-git push origin main       # dispara build + deploy en Vercel (~1 min)
+git push origin main
+vercel login              # una vez por máquina
+vercel --prod --yes       # build en Vercel y publica en www.baboontechnologies.com (~1 min)
 ```
+
+`vercel.json` reescribe todas las rutas a `index.html` para que las páginas de la SPA (`/soluciones`, `/equipo`…)
+funcionen al abrirlas directamente; sin él dan 404 (`dist/_redirects` es formato Netlify y Vercel lo ignora).
 
 Estado del deploy: dashboard de Vercel → proyecto `baboon-technologies` → Deployments.
 
